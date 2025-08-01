@@ -1,3 +1,4 @@
+```yaml
 pr_compliances:
   - title: "Best Practice Item 1 Compliance"
     compliance_label: true
@@ -10,3 +11,5 @@ pr_compliances:
     objective: "Code must follow best practice item #2 from best_practices.md"
     success_criteria: "Code follows the pattern described in item 2"
     failure_criteria: "Code does not follow the pattern from best practice item 2"
+
+```
